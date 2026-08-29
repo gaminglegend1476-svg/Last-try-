@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Sujayita ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#050505;color:#fff;font-family:monospace;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.screen{width:min(92vw,430px);min-height:650px;border:3px solid #252525;border-radius:22px;background:#090909;box-shadow:0 0 35px #000 inset,0 0 20px rgba(255,255,255,.05);padding:25px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.heart{font-size:68px;animation:pulse 1.2s infinite}.title{font-size:24px;text-align:center;margin:18px 0 8px}.to{opacity:.7;margin-bottom:20px}
+.msg{font-size:18px;line-height:1.65;text-align:center;min-height:115px;display:flex;align-items:center}
+.cursor{width:9px;height:20px;background:#fff;margin-left:4px;animation:blink .7s steps(1) infinite}
+@keyframes blink{50%{opacity:0}} @keyframes pulse{50%{transform:scale(1.12)}}
+.song{width:100%;margin-top:8px;border:1px solid #333;border-radius:12px;padding:9px;text-align:center;background:#0d0d0d}
+.song iframe{width:100%;height:92px;border:0;border-radius:8px}
+button{margin-top:16px;border:2px solid #777;background:#111;color:#fff;border-radius:12px;padding:12px 18px;font:inherit;cursor:pointer}
+.love{display:none;text-align:center;font-size:21px;line-height:1.6}.love .big{font-size:62px}
+.tiny{position:absolute;bottom:14px;font-size:10px;opacity:.3}
+</style>
+</head>
+<body>
+<div class="screen">
+  <div id="main">
+    <div class="heart">♡</div>
+    <div class="title">PLEASE FORGIVE ME</div>
+    <div class="to">for Sujayita</div>
+    <div class="msg"><span id="typed"></span><span class="cursor"></span></div>
+
+    <div class="song">
+      <div style="font-size:12px;opacity:.6;margin-bottom:6px">🎵 Rakhlo Tum Chupaake</div>
+      <audio id="song" controls preload="metadata" style="width:100%">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+      <div style="font-size:10px;opacity:.45;margin-top:5px">▶️ Play the song</div>
+    </div>
+
+    <button onclick="forgive()">It's okay, main aapse baat krungii yayy</button>
+  </div>
+
+  <div id="love" class="love">
+    <div class="big">♡</div>
+    YAYYY 🥹❤️<br>
+    Thank you, Sujayita!<br>
+    <small>Ab baat karte hain 🫶</small>
+  </div>
+  <div class="tiny">made with ❤️</div>
+</div>
+
+<script>
+const text="Please forgive me bcha… agli baar nhi hoga 🥺 ek chance de dede.";
+let i=0;
+function type(){if(i<=text.length){document.getElementById('typed').textContent=text.slice(0,i++);setTimeout(type,55)}}
+function forgive(){document.getElementById('main').style.display='none';document.getElementById('love').style.display='block'}
+type();
+</script>
+</body>
+</html>
